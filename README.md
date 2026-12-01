@@ -81,6 +81,27 @@
 
 ---
 
+## 🚀 Featured Projects
+
+### 📌 Campus Connect
+**Lost and Found Management System**
+
+- Developed a web application to help students report and manage lost and found items.
+- Implemented functionality to add, view, search and filter items.
+- Integrated Flask with MySQL for data management.
+
+**Technologies:** Python, Flask, MySQL
+
+### 📌 Smart Job Recommendation System
+
+- Developed an NLP-based application to match resumes with job descriptions.
+- Used TF-IDF and Cosine Similarity to calculate job relevance.
+- Implemented skill gap analysis to identify missing skills.
+
+**Technologies:** Python, Flask, MySQL, Scikit-learn, NLP
+
+---
+
 ## 🏆 Certifications
 
 - 🥇 NPTEL – Programming in Java 
