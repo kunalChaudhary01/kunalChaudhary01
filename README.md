@@ -4,7 +4,7 @@
 <h3 align="center">Computer Science & Data Science Student | Software Development Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%7C+Python+%7C+C+%7C+SQL;Software+Development+Enthusiast;Backend+Development+%7C+Machine+Learning;Always+Learning+Something+New" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%7C+Python+%7C+C+%7C+SQL;Software+Development+Enthusiast;Backend+Development+%7C+Machine+Learning;Always+Learning+Something+New" alt="Typing SVG" />
 </p>
 
 ---
@@ -23,6 +23,7 @@
 ## 💻 Technical Skills
 
 ### Programming Languages
+
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -32,6 +33,7 @@
 </p>
 
 ### Core Computer Science
+
 - Data Structures & Algorithms
 - Object-Oriented Programming (OOP)
 - Database Management Systems (DBMS)
@@ -39,17 +41,20 @@
 - Computer Networks
 
 ### Backend Development
+
 <p>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge"/>
 </p>
 
 ### Database
+
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### AI / Machine Learning
+
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -59,6 +64,7 @@
 </p>
 
 ### Web Technologies
+
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -66,6 +72,7 @@
 </p>
 
 ### Tools & Platforms
+
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -74,30 +81,9 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### 📌 Campus Connect
-**Lost and Found Management System**
-
-- Developed a web application to help students report and manage lost and found items.
-- Implemented functionality to add, view, search and filter items.
-- Integrated Flask with MySQL for data management.
-
-**Technologies:** Python, Flask, MySQL
-
-### 📌 Smart Job Recommendation System
-
-- Developed an NLP-based application to match resumes with job descriptions.
-- Used TF-IDF and Cosine Similarity to calculate job relevance.
-- Implemented skill gap analysis to identify missing skills.
-
-**Technologies:** Python, Flask, MySQL, Scikit-learn, NLP
-
----
-
 ## 🏆 Certifications
 
-- 🥇 NPTEL – Programming in Java (93 Marks)
+- 🥇 NPTEL – Programming in Java 
 - 🏅 NPTEL – Python for Data Science (Top 2%)
 - 📜 Cisco – Data Analytics Essentials
 - 📜 HackerRank – Problem Solving Basic
